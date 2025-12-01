@@ -86,7 +86,7 @@ def get_peppol_info(vat, _type):
     while response.status_code == 429:
         print("Rate limited, retrying...")
         response = requests.get(peppol_endpoint)
-        time.sleep(0.2)
+        time.sleep(1)
 
     try:
         root = ET.fromstring(response.text)
