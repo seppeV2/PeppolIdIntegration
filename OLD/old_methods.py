@@ -102,8 +102,3 @@ def save_file_based_on_str(container_client, body :str, path: str, file_name: st
     container_client.upload_blob(name=f"{path}/{file_name}", data=body, overwrite=True)    
     logging.info(f"Saved file {file_name} to input container on location {path}/{file_name}")
 
-def save_transformed_data(out_container_client, df, filename):
-    
-    csv_buffer = StringIO()
-    df.to_csv(csv_buffer, index=False, sep=';', decimal='.', lineterminator='\r\n')
-    out_container_client.upload_blob(name=f'peppol_id_import/{filename}', data=csv_buffer.getvalue(), overwrite=True)
