@@ -24,7 +24,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 # ENVIRONMENT VARIABLES - CONFIGURE THESE
 # =============================================================================
 os.environ['useConnectionString'] = 'True'  # Set to 'True' if using connection string
-os.environ['ContainerConnectionString'] = ''#'DefaultEndpointsProtocol=https;AccountName=saintegr8uatpeppol;AccountKey=ptOQb8rr29p5mmaPFmVsQhWxL7hcDMh4oTrCkw/QyjtlwThaahQDU9YTjjlJpb3G6iuL3DfFVDNY+AStnPqf9Q==;EndpointSuffix=core.windows.net'
+os.environ['ContainerConnectionString'] = ''
 os.environ['ContainerName'] = 'ctintegr8uatpeppol'
 # os.environ['StorageAccountURL'] = 'https://YOUR_STORAGE_ACCOUNT.blob.core.windows.net'  # Only needed if useConnectionString = 'False'
 
